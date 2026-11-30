@@ -2,7 +2,7 @@
 
 [![apptierlist/mcp MCP server](https://glama.ai/mcp/servers/apptierlist/mcp/badges/score.svg)](https://glama.ai/mcp/servers/apptierlist/mcp)
 
-Ranked iPhone app lists for AI agents, listed in the [Claude connectors directory](https://claude.ai/directory/apptierlist) and the official MCP registry. AppTierList sorts iOS apps by the job they do
+Ranked iPhone app lists for AI agents, listed in the [Claude connectors directory](https://claude.ai/directory/apptierlist), [Cursor Directory](https://cursor.directory/plugins/apptierlist) and the [official MCP registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.apptierlist/apptierlist). AppTierList sorts iOS apps by the job they do
 (VPNs, meditation, AI companions, habit trackers and about 1,200 more) and ranks every app in a
 list S to F from public App Store signals: rating, how many people rated it, where the
 App Store itself ranks it for the list's searches in five countries, and how recently it
@@ -49,6 +49,12 @@ claude mcp add --transport http apptierlist https://apptierlist.com/mcp
 ```
 
 Any other client that speaks Streamable HTTP: the server URL, no key.
+
+**Agent skill:** [`skills/apptierlist`](skills/apptierlist/SKILL.md) tells an agent which tool to call for each kind of question. Install it with:
+
+```bash
+npx skills add apptierlist/mcp
+```
 
 ## Tools
 
