@@ -117,6 +117,17 @@ Records are cached for up to an hour: poll `/api/v1/changes?after_id=` rather th
 list. Every app is re-read from the App Store at least every two days, and each list's App Store
 search ranks about twice a day.
 
+## Listed in
+
+- [Claude connectors directory](https://claude.ai/directory/apptierlist)
+- [Official MCP registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.apptierlist/apptierlist)
+- [Grok Build Directory](https://grok-build.directory/plugins/apptierlist) (formerly Cursor Directory)
+- [Glama](https://glama.ai/mcp/connectors/com.apptierlist/apptierlist)
+- [mcpservers.org](https://mcpservers.org/servers/apptierlist-com-agents)
+- [TensorBlock MCP directory](https://www.tensorblock.co/mcp/apptierlist-com-agents-7f6d7b03)
+- [DevHunt](https://devhunt.org/tool/apptierlist)
+- GitHub lists: [mcpHQ/awesome-mcp-servers](https://github.com/mcpHQ/awesome-mcp-servers), [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers), [SecretiveShell/Awesome-llms-txt](https://github.com/SecretiveShell/Awesome-llms-txt)
+
 ## License
 
 The documentation in this repository is MIT licensed. The rankings are free for any use,
