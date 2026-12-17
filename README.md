@@ -1,7 +1,5 @@
 # AppTierList MCP server
 
-[![AppTierList MCP connector](https://glama.ai/mcp/connectors/com.apptierlist/apptierlist/badges/score.svg)](https://glama.ai/mcp/connectors/com.apptierlist/apptierlist)
-
 Ranked iPhone app lists for AI agents, listed in the [Claude connectors directory](https://claude.ai/directory/apptierlist), [Grok Build Directory](https://grok-build.directory/plugins/apptierlist) (formerly [Cursor Directory](https://cursor.directory/plugins/apptierlist)) and the [official MCP registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.apptierlist/apptierlist). AppTierList sorts iOS apps by the job they do
 (VPNs, meditation, AI companions, habit trackers and about 1,200 more) and ranks every app in a
 list S to F from public App Store signals: rating, how many people rated it, where the
