@@ -120,7 +120,6 @@ search ranks about twice a day.
 - [Claude connectors directory](https://claude.ai/directory/apptierlist)
 - [Official MCP registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.apptierlist/apptierlist)
 - [Grok Build Directory](https://grok-build.directory/plugins/apptierlist) (formerly Cursor Directory)
-- [Glama](https://glama.ai/mcp/connectors/com.apptierlist/apptierlist)
 - [mcpservers.org](https://mcpservers.org/servers/apptierlist-com-agents)
 - [TensorBlock MCP directory](https://www.tensorblock.co/mcp/apptierlist-com-agents-7f6d7b03)
 - [DevHunt](https://devhunt.org/tool/apptierlist)
