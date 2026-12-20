@@ -123,7 +123,7 @@ search ranks about twice a day.
 - [mcpservers.org](https://mcpservers.org/servers/apptierlist-com-agents)
 - [TensorBlock MCP directory](https://www.tensorblock.co/mcp/apptierlist-com-agents-7f6d7b03)
 - [DevHunt](https://devhunt.org/tool/apptierlist)
-- GitHub lists: [mcpHQ/awesome-mcp-servers](https://github.com/mcpHQ/awesome-mcp-servers), [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers), [SecretiveShell/Awesome-llms-txt](https://github.com/SecretiveShell/Awesome-llms-txt)
+- GitHub lists: [mcpHQ/awesome-mcp-servers](https://github.com/mcpHQ/awesome-mcp-servers), [TensorBlock/awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers), [SecretiveShell/Awesome-llms-txt](https://github.com/SecretiveShell/Awesome-llms-txt), [awesome-claude-connectors](https://github.com/rdmgator12/awesome-claude-connectors)
 
 ## License
 
